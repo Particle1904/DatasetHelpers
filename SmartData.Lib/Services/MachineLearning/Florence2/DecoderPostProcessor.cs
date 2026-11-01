@@ -2,7 +2,7 @@ using SixLabors.ImageSharp;
 
 using System.Text.RegularExpressions;
 
-namespace FlorenceTwoLab.Core;
+namespace SmartData.Lib.Services.MachineLearning.Florence2;
 
 // TODO: should split this class into multiple classes, one per task configuration
 public partial class DecoderPostProcessor

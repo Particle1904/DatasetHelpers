@@ -1,4 +1,4 @@
-﻿using FlorenceTwoLab.Core;
+﻿using SmartData.Lib.Services.MachineLearning.Florence2;
 
 using Interfaces.MachineLearning;
 using Interfaces.MachineLearning.SAM2;

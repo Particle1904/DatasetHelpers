@@ -2,7 +2,7 @@ using System.Diagnostics;
 
 using Microsoft.ML.OnnxRuntime.Tensors;
 
-namespace FlorenceTwoLab.Core;
+namespace SmartData.Lib.Services.MachineLearning.Florence2;
 
 public class EncoderPreProcessor
 {

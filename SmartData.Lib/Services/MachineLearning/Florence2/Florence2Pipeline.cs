@@ -2,13 +2,13 @@ using Microsoft.ML.OnnxRuntime.Tensors;
 
 using SixLabors.ImageSharp;
 
-namespace FlorenceTwoLab.Core;
+namespace SmartData.Lib.Services.MachineLearning.Florence2;
 
 public partial class Florence2Pipeline : IDisposable
 {
-    private readonly ImageProcessor _imageProcessor;
+    private readonly Florence2ImageProcessor _imageProcessor;
     private readonly BartTokenizer _tokenizer;
-    private readonly ModelRunner _modelRunner;
+    private readonly Florence2ModelRunner _modelRunner;
     private readonly EncoderPreProcessor _encoderPreprocessor;
     private readonly DecoderPostProcessor _postProcessor;
 
@@ -20,7 +20,7 @@ public partial class Florence2Pipeline : IDisposable
     /// <param name="modelRunner">The model runner that executes vision, encoder, and decoder models.</param>
     /// <param name="encoderPreProcessor">The preprocessor that combines vision and text features for encoding.</param>
     /// <param name="postProcessor">The post-processor that converts model output into final structured results.</param>
-    private Florence2Pipeline(ImageProcessor imageProcessor, BartTokenizer tokenizer, ModelRunner modelRunner,
+    private Florence2Pipeline(Florence2ImageProcessor imageProcessor, BartTokenizer tokenizer, Florence2ModelRunner modelRunner,
         EncoderPreProcessor encoderPreProcessor, DecoderPostProcessor postProcessor)
     {
         _imageProcessor = imageProcessor;
@@ -37,9 +37,9 @@ public partial class Florence2Pipeline : IDisposable
     /// <returns>A task representing the asynchronous operation. The result is an initialized <see cref="Florence2Pipeline"/> instance.</returns>
     public static async Task<Florence2Pipeline> CreateAsync(Florence2Config config)
     {
-        ImageProcessor imageProcessor = new ImageProcessor();
+        Florence2ImageProcessor imageProcessor = new Florence2ImageProcessor();
         BartTokenizer tokenizer = await BartTokenizer.FromPretrainedAsync(config.MetadataDirectory);
-        ModelRunner modelRunner = new ModelRunner(config);
+        Florence2ModelRunner modelRunner = new Florence2ModelRunner(config);
         EncoderPreProcessor encoderPreProcessor = new EncoderPreProcessor();
         DecoderPostProcessor postProcessor = new DecoderPostProcessor();
 

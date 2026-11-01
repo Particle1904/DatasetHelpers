@@ -4,9 +4,9 @@ using SixLabors.ImageSharp;
 using SixLabors.ImageSharp.PixelFormats;
 using SixLabors.ImageSharp.Processing;
 
-namespace FlorenceTwoLab.Core;
+namespace SmartData.Lib.Services.MachineLearning.Florence2;
 
-public class ImageProcessor
+public class Florence2ImageProcessor
 {
     private const int ImageSize = 768;
     private const float RescaleFactor = 1.0f / 255.0f;

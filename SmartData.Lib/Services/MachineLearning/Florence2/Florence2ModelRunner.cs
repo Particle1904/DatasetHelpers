@@ -1,9 +1,9 @@
 using Microsoft.ML.OnnxRuntime;
 using Microsoft.ML.OnnxRuntime.Tensors;
 
-namespace FlorenceTwoLab.Core;
+namespace SmartData.Lib.Services.MachineLearning.Florence2;
 
-internal sealed class ModelRunner : IDisposable
+internal sealed class Florence2ModelRunner : IDisposable
 {
     private readonly string _visionEncoderModelName = "florence2VisionEncoder.onnx";
     private readonly string _embedTokensModelName = "florence2EmbedTokens.onnx";
@@ -20,7 +20,7 @@ internal sealed class ModelRunner : IDisposable
     private readonly SessionOptions _sessionOptions;
     private bool _useGPU = true;
 
-    public ModelRunner(IOnnxModelPathProvider pathProvider)
+    public Florence2ModelRunner(IOnnxModelPathProvider pathProvider)
     {
         _modelDirectory = pathProvider.OnnxModelDirectory;
         _sessionOptions = CreateSessionOptions(_useGPU);
@@ -291,12 +291,6 @@ internal sealed class ModelRunner : IDisposable
         {
             try
             {
-                sessionOptions.AppendExecutionProvider_DML(0);
-            }
-            catch (Exception) { /* DML Failed */ }
-
-            try
-            {
                 sessionOptions.AppendExecutionProvider_CUDA(0);
             }
             catch (Exception) { /* CUDA Failed */ }
@@ -306,6 +300,12 @@ internal sealed class ModelRunner : IDisposable
                 sessionOptions.AppendExecutionProvider_ROCm(0);
             }
             catch (Exception) { /* ROCm Failed */ }
+
+            try
+            {
+                sessionOptions.AppendExecutionProvider_DML(0);
+            }
+            catch (Exception) { /* DML Failed */ }
         }
 
         sessionOptions.ApplyConfiguration();

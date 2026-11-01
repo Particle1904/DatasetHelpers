@@ -1,4 +1,4 @@
-﻿namespace FlorenceTwoLab.Core;
+﻿namespace SmartData.Lib.Services.MachineLearning.Florence2;
 
 /// <summary>
 /// Enumerates the supported Florence-2 task types

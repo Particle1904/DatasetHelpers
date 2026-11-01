@@ -1,4 +1,4 @@
-﻿using FlorenceTwoLab.Core;
+﻿using SmartData.Lib.Services.MachineLearning.Florence2;
 
 using SixLabors.ImageSharp;
 

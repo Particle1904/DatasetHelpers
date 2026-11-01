@@ -1,7 +1,7 @@
 ﻿
 Microsoft Visual Studio Solution File, Format Version 12.00
-# Visual Studio Version 17
-VisualStudioVersion = 17.5.33414.496
+# Visual Studio Version 18
+VisualStudioVersion = 18.11.12324.101 stable
 MinimumVisualStudioVersion = 10.0.40219.1
 Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "SmartData.Lib", "SmartData.Lib\SmartData.Lib.csproj", "{FE346AF3-A75E-406D-BBC9-0B302C8A28A7}"
 EndProject
@@ -11,8 +11,6 @@ Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "DatasetProcessorDesktop", "
 	ProjectSection(ProjectDependencies) = postProject
 		{FE346AF3-A75E-406D-BBC9-0B302C8A28A7} = {FE346AF3-A75E-406D-BBC9-0B302C8A28A7}
 	EndProjectSection
-EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Florence2Lab.Core", "Florence2Lab.Core\Florence2Lab.Core.csproj", "{86002CE0-0DC0-47F2-8C87-6D15E2BB1CB9}"
 EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
@@ -57,18 +55,6 @@ Global
 		{8BC8B600-5317-4805-8038-39F47BBCA19D}.Release|x64.Build.0 = Release|Any CPU
 		{8BC8B600-5317-4805-8038-39F47BBCA19D}.Release|x86.ActiveCfg = Release|Any CPU
 		{8BC8B600-5317-4805-8038-39F47BBCA19D}.Release|x86.Build.0 = Release|Any CPU
-		{86002CE0-0DC0-47F2-8C87-6D15E2BB1CB9}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
-		{86002CE0-0DC0-47F2-8C87-6D15E2BB1CB9}.Debug|Any CPU.Build.0 = Debug|Any CPU
-		{86002CE0-0DC0-47F2-8C87-6D15E2BB1CB9}.Debug|x64.ActiveCfg = Debug|Any CPU
-		{86002CE0-0DC0-47F2-8C87-6D15E2BB1CB9}.Debug|x64.Build.0 = Debug|Any CPU
-		{86002CE0-0DC0-47F2-8C87-6D15E2BB1CB9}.Debug|x86.ActiveCfg = Debug|Any CPU
-		{86002CE0-0DC0-47F2-8C87-6D15E2BB1CB9}.Debug|x86.Build.0 = Debug|Any CPU
-		{86002CE0-0DC0-47F2-8C87-6D15E2BB1CB9}.Release|Any CPU.ActiveCfg = Release|Any CPU
-		{86002CE0-0DC0-47F2-8C87-6D15E2BB1CB9}.Release|Any CPU.Build.0 = Release|Any CPU
-		{86002CE0-0DC0-47F2-8C87-6D15E2BB1CB9}.Release|x64.ActiveCfg = Release|Any CPU
-		{86002CE0-0DC0-47F2-8C87-6D15E2BB1CB9}.Release|x64.Build.0 = Release|Any CPU
-		{86002CE0-0DC0-47F2-8C87-6D15E2BB1CB9}.Release|x86.ActiveCfg = Release|Any CPU
-		{86002CE0-0DC0-47F2-8C87-6D15E2BB1CB9}.Release|x86.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE

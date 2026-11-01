@@ -1,4 +1,4 @@
-namespace FlorenceTwoLab.Core.Utils;
+namespace SmartData.Lib.Services.MachineLearning.Florence2.Utils;
 
 public class Trie
 {

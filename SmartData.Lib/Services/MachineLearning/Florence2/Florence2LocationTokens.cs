@@ -1,6 +1,6 @@
 using SixLabors.ImageSharp;
 
-namespace FlorenceTwoLab.Core;
+namespace SmartData.Lib.Services.MachineLearning.Florence2;
 
 public static class Florence2LocationTokens
 {

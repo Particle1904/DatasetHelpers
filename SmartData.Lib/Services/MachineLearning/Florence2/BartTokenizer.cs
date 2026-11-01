@@ -1,10 +1,10 @@
-using FlorenceTwoLab.Core.Utils;
+using SmartData.Lib.Services.MachineLearning.Florence2.Utils;
 
 using System.Text;
 using System.Text.Json;
 using System.Text.RegularExpressions;
 
-namespace FlorenceTwoLab.Core;
+namespace SmartData.Lib.Services.MachineLearning.Florence2;
 
 public partial class BartTokenizer
 {
